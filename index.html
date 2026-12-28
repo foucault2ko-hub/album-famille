@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr" data-mode="famille" data-media-prefix="media/">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#183c34" />
+  <title>L'Album de Famille — Decaudaveine &amp; Cortyl</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="top wrap">
+      <a href="#eventail" class="brand">
+        <svg viewBox="0 0 42 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <path d="M21 5v33m-8 4 8-5 8 5m-8-7 12-10m-12 6L9 21m12 4 9-9m-9 5-9-9" />
+          <g fill="currentColor" stroke="none">
+            <path d="M21 1q-6 7 0 12 6-5 0-12M3 16q0 10 11 9Q13 17 3 16M38 20q0 11-11 10 1-9 11-10M34 7q-10 1-9 12 10-1 9-12M8 5q-1 11 10 11Q18 6 8 5M3 29q3 10 13 5Q11 28 3 29M39 32q-6 0-10 4 9 4 10-4" />
+          </g>
+        </svg>
+        <span>L'Album de Famille</span>
+      </a>
+      <span class="private">Souvenir familial · 28 décembre 2026</span>
+      <div class="hdr-controls">
+        <div class="size-switch" role="group" aria-label="Taille du texte">
+          <button type="button" class="size-btn" data-fontsize="small" title="Texte plus petit">A−</button>
+          <button type="button" class="size-btn on" data-fontsize="normal" title="Taille normale">A</button>
+          <button type="button" class="size-btn" data-fontsize="large" title="Texte plus grand">A+</button>
+        </div>
+        <button type="button" id="modeToggle" class="light mode-btn">Version complète</button>
+      </div>
+    </div>
+    <div class="navwrap">
+      <nav class="wrap" id="mainNav" aria-label="Menu principal"></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap"></main>
+
+  <dialog id="modal">
+    <div class="dialogtop">
+      <span class="eyebrow" id="dtype"></span>
+      <button type="button" id="close" aria-label="Fermer">×</button>
+    </div>
+    <div id="modalbody"></div>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <span>Album de famille préparé avec soin pour les grands-parents de Foucault Decaudaveine.</span>
+      <div class="smallrow">
+        <a href="complet.html">Accéder au dossier de recherche complet</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
